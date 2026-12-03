@@ -1,6 +1,6 @@
 {
-  "llvmVersion": "llvmorg-23.1.6",
-  "llvmCommit": "5b10d2d74929eae78912771222c9855af97496f4",
+  "llvmVersion": "llvmorg-23.1.7",
+  "llvmCommit": "6532c21545b74e8dbc62183785d397da73e2442e",
   "emscriptenVersion": "4.0.23",
   "emsdkCommit": "c0bb220cb6e6f4e0fabb6f6db9efd53390ef5e56",
   "files": {
